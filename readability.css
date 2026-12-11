@@ -1,0 +1,100 @@
+/* Supervisor review, December 2026: readable documents and dialogue on the left. */
+body {font-size:16px}
+main,.header-inner,.footer {max-width:1536px}
+.brand {font-size:19px;max-width:390px}
+.brand small,.local-label,.footer {font-size:13px}
+.welcome-copy h1 {font-size:clamp(34px,3.8vw,54px)}
+.quiet,.prototype-note,.how li span {font-size:14px}
+.play-grid {grid-template-columns:minmax(350px,.95fr) minmax(0,1.65fr);grid-template-areas:'talk scene' 'talk desk' 'dock dock';gap:0 24px}
+.talk-panel {padding:24px;min-width:0}
+.talk-heading h2 {font-size:21px}
+.talk-heading>div>span {font-size:14px;line-height:1.5}
+.talk-panel .conversation-log {max-height:620px}
+.conversation-log p,.talk-panel .dialogue-request>p {font-size:17px;line-height:1.6}
+.conversation-log p>span,.dialogue-request>p>span {font-size:13px}
+.talk-panel .dialogue-request .reply-choice,.talk-panel>.button,.ask-menu .question {font-size:16px;line-height:1.5;padding:13px;min-height:48px}
+.dialogue-request>small,.question-jump,.ask-menu summary {font-size:14px}
+.helper-flow,.dialogue-procedure {margin-top:20px;padding-top:18px;border-top:1px solid var(--line)}
+.helper-flow h3 {font-size:19px}
+.helper-flow p,.dialogue-procedure p {font-size:16px;line-height:1.6;margin:8px 0 14px}
+.helper-flow .button,.dialogue-procedure .button {width:100%;font-size:16px}
+.neutral-receipt,.visit-finished p {font-size:16px}
+.shift-date,.queue>span,.counter-game .shift-bottom {font-size:14px}
+.counter-scene {height:210px}
+.workdesk {height:650px}
+.movable-paper {--paper-w:340px;--paper-h:500px}
+.movable-paper.register.opened {--paper-w:390px;--paper-h:590px}
+.movable-paper.closed {--paper-w:240px;--paper-h:180px}
+.drag-handle,.paper-tabs button,.give-paper {font-size:14px;min-height:44px}
+.paper-cover>b {font-size:19px}
+.paper-cover>span {font-size:14px}
+.handover-zone span {font-size:15px}
+.handover-zone small {font-size:12px}
+.desk-help,.compare-tools,.compare-tools button {font-size:13px}
+.desk-calendar small,.desk-calendar>span {font-size:12px}
+.desk-calendar time>span {font-size:14px}
+.identity-top>strong {font-size:15px}
+.identity-top>span,.photo-column>span,.identity-bottom>span {font-size:10px}
+.doc-field>span,.record-entry>span,.signatures span {font-size:13px}
+.doc-field>b,.record-entry>b,.record-person .doc-field>b {font-size:15px;line-height:1.5}
+.identity-bottom .doc-field>b {font-size:13px}
+.identity-pages {grid-template-columns:76px minmax(0,1fr);gap:12px}
+.record-sheet>h3 {font-size:17px}
+.record-sheet>.text-button,.record-book-label,.record-action-hint {font-size:13px;line-height:1.5}
+.record-book-label {margin:8px 0;color:var(--blue)}
+.paper-action,.helper-entry,.record-sheet .receipt-status {font-size:14px}
+.register-books {display:grid;grid-template-columns:1fr;gap:6px;padding:12px}
+.register-books button {font-size:14px;text-align:left;line-height:1.4;padding:9px 12px;min-height:44px}
+#voter-search label,#surname,.search-button,.voter-list b {font-size:15px}
+.voter-list span,.search-count {font-size:13px}
+.commission-note,.list-notice,.evidence-sheet>p {font-size:15px}
+.commission-note h3,.evidence-sheet h3 {font-size:18px}
+.case-reply b,.commission-note .button,.list-notice .button {font-size:14px}
+.excluded-voter {padding:14px 0;border-bottom:1px solid #c9bdab}
+.excluded-voter b {font-size:16px}
+.excluded-voter p {font-size:14px;padding:6px 0;color:#6b4934}
+.excluded-voter small {font-size:13px;display:block;line-height:1.5}
+.decision-dock p {font-size:16px}
+.decision-dock h2 {font-size:21px}
+.decision-buttons .button {font-size:18px;min-width:160px}
+.review-content,.checks p,.chosen,.guide-content p {font-size:16px}
+.inspection-note {font-size:16px}
+@media(max-width:1150px){
+  .play-grid {grid-template-columns:350px minmax(0,1fr);gap:0 18px}
+  .talk-panel {padding:18px}
+  .movable-paper.register.opened {--paper-w:min(370px,calc(100% - 24px))}
+  .movable-paper {--paper-w:min(330px,calc(100% - 24px))}
+  .table-toolbar {flex-wrap:wrap}
+  .header-inner {gap:20px}
+  .local-label {display:none}
+}
+@media(max-width:950px){
+  .play-grid {grid-template-columns:1fr;grid-template-areas:'talk' 'scene' 'desk' 'dock'}
+  .talk-panel {border:1px solid var(--line);border-radius:12px;margin-bottom:20px}
+  .talk-panel .conversation-log {max-height:530px}
+  .talk-heading {display:flex}
+  .talk-heading h2 {font-size:21px}
+  .talk-heading>div>span {font-size:14px}
+  .decision-dock {flex-wrap:wrap}
+  .header-inner {flex-wrap:wrap;gap:10px 24px}
+  .header nav {margin-left:0}
+}
+@media(max-width:600px){
+  main {padding:20px 14px}
+  .header-inner {padding:14px}
+  .brand {font-size:17px}
+  .header nav {gap:22px}
+  .talk-panel {padding:16px}
+  .conversation-log p,.talk-panel .dialogue-request>p {font-size:16px}
+  .talk-panel .conversation-log {max-height:500px}
+  .dialogue-request {padding:12px}
+  .talk-panel .dialogue-request .reply-choice {font-size:15px}
+  .movable-paper {--paper-w:min(325px,calc(100% - 24px))}
+  .movable-paper.register.opened {--paper-w:min(365px,calc(100% - 24px));--paper-h:590px}
+  .movable-paper.ballot {--paper-w:220px;--paper-h:240px}
+  .decision-buttons {width:100%}
+  .decision-buttons .button {min-width:0;font-size:17px}
+  .document-zoom .doc-field>b {font-size:16px}
+  .document-zoom .doc-field>span {font-size:13px}
+  .footer {padding:20px 14px;flex-wrap:wrap}
+}
