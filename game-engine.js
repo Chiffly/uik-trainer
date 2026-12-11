@@ -123,7 +123,7 @@ window.UikEngine = (() => {
     const expected=review?(review.admitted?'issue':'decline'):v.expected;
     const decisionText=review?review.steps.find(step=>step.id==='decision').text:v.outcome;
     check('Решение о выдаче',r.decision===expected,decisionText||outcomes[v.id]||outcomes.ordinary);
-    check('Ответ посетителю',r.answers.request===v.request.correct,v.request.explanation);
+    check('Ответ избирателю',r.answers.request===v.request.correct,v.request.explanation);
     if(r.decision==='issue'){
       check('Запись в списке',r.selectedVoter===v.id,'Оформлять выдачу следует в записи того избирателя, которому выдаётся бюллетень.');
       if(v.replacement){

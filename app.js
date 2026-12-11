@@ -134,7 +134,7 @@
   }
 
   function eventLabel(e,v){
-    const labels={chair:'Передали вопрос о списке председателю','helper-check':'Осмотрели паспорт помощника',greet:'Поздоровались',request:'Получили документ',list:'Открыли запись в списке',helper:'Получили документ помощника','ballot-given':'Передали бюллетень','document-returned':'Вернули документ','helper-returned':'Вернули паспорт помощника','spoiled-note':'Сделали запись и подписали испорченный бюллетень','secretary-sign':'Получили подпись секретаря','cancel-spoiled':'Погасили испорченный бюллетень'};
+    const labels={'settler-proof':'Проверили удостоверение вынужденного переселенца и регистрацию',chair:'Передали вопрос о списке председателю','helper-check':'Осмотрели паспорт помощника',greet:'Поздоровались',request:'Получили документ',list:'Открыли запись в списке',helper:'Получили документ помощника','ballot-given':'Передали бюллетень','document-returned':'Вернули документ','helper-returned':'Вернули паспорт помощника','spoiled-note':'Сделали запись и подписали испорченный бюллетень','secretary-sign':'Получили подпись секретаря','cancel-spoiled':'Погасили испорченный бюллетень'};
     if(labels[e])return labels[e];
     const [type,id]=e.split(':');
     if(type==='case')return E.dossier(v,state.edition)?.steps.find(step=>step.id===id)?.label||'Решение УИК';
